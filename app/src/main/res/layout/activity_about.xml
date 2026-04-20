@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AboutActivity"
+    android:orientation="vertical"
+    android:background="#4CAF50">
+
+<!--    Textview-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About App"
+        android:textSize="40sp"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:textStyle="bold"
+        android:padding="5dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="20dp"
+        android:padding="20dp"
+        android:layout_margin="10dp"
+        android:background="#48A111">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SokoGarden is a modern marketplace app designed to connect local sellers, farmers, and small businesses with nearby customers. The platform makes it easy to discover fresh produce, handmade goods, household essentials, and unique local products—all in one place.
+
+With a simple and user-friendly interface, SokoGarden allows vendors to list their products quickly, manage inventory, and receive orders in real time. Customers can browse categories, compare prices, and support local sellers from the comfort of their phones.
+
+SokoGarden aims to empower communities by promoting local trade, reducing supply chain gaps, and making everyday shopping more accessible, affordable, and sustainable. It was developed by Brian"
+            android:textSize="20sp"
+            android:background="@drawable/edittext_shape"
+            android:padding="10dp"
+            android:id="@+id/about_text"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Speak now"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_margin="20dp"
+            android:backgroundTint="#CDDC39"
+            android:id="@+id/speak_button"/>
+
+</LinearLayout>
+</LinearLayout>

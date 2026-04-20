@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+
+
+    <ImageView
+        android:layout_height="250dp"
+        android:layout_width="350dp"
+        android:src="@drawable/ic_launcher_background"
+        android:scaleType="fitCenter"
+        android:id="@+id/product_photo"
+        />
+
+
+
+<!--    product name -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product name"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:id="@+id/product_name"/>
+
+
+<!--    product description-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This is default text for description"
+        android:layout_margin="10dp"
+        android:textSize="15sp"
+        android:id="@+id/product_description"/>
+
+
+<!--    product cost-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KSH 100"
+        android:layout_margin="5dp"
+        android:textColor="#4CAF50"
+        android:textStyle="bold"
+        android:id="@+id/product_cost"/>
+
+
+<!--    purchase now button-->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Purchase now"
+        android:layout_margin="20dp"
+        android:backgroundTint="#009688"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:id="@+id/purchase"/>
+
+
+
+</LinearLayout>
